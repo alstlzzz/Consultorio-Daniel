@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consultorio Daniel</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --azul-claro: #a6d3ff;
+            --azul-oscuro: #0077cc;
+            --blanco: #ffffff;
+            --gris: #f5f5f5;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+
+        nav {
+            background-color: var(--blanco);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 60px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 10;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        nav .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.2em;
+            font-weight: bold;
+            color: var(--azul-oscuro);
+        }
+
+        nav .logo img {
+            width: 40px;
+            height: 40px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--azul-oscuro);
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: var(--azul-claro);
+        }
+
+        .hero {
+            height: 90vh;
+            background: url(fondo.jpg) no-repeat center center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            margin-top: 70px;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .hero h1 {
+            color: var(--azul-oscuro);
+            font-size: 3em;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+        }
+
+        .hero p {
+            color: white;
+            font-size: 1.2em;
+            margin-top: 10px;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
+        }
+
+
+        .cita {
+            background-color: var(--gris);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .cita h2 {
+            color: var(--azul-oscuro);
+            margin-bottom: 30px;
+            font-size: 2em;
+        }
+
+        form {
+            background-color: var(--blanco);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        form input,
+        form select,
+        form button {
+            width: 100%;
+            margin-bottom: 15px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1em;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        form button {
+            background-color: var(--azul-oscuro);
+            color: white;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            border: none;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        form button:hover {
+            background-color: var(--azul-claro);
+            color: var(--azul-oscuro);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--blanco);
+            color: var(--azul-oscuro);
+            font-weight: 500;
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <img src="logo.png" alt="logo dental">
+            Consultorio Daniel
+        </div>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#cita">Agendar cita</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="inicio">
+        <div>
+            <h1>Tu sonrisa, nuestra prioridad</h1>
+            <p>Confía en nuestros especialistas para cuidar tu salud dental.</p>
+        </div>
+    </section>
+
+    <section class="cita" id="cita">
+        <h2>Agenda tu cita</h2>
+        <form>
+            <input type="text" placeholder="Nombre completo" required>
+            <input type="email" placeholder="Correo electrónico" required>
+            <input type="date" required>
+            <select required>
+                <option value="">Selecciona el tipo de consulta</option>
+                <option>Limpieza dental</option>
+                <option>Revisión general</option>
+                <option>Ortodoncia</option>
+                <option>Blanqueamiento</option>
+            </select>
+            <button type="submit">Agendar cita</button>
+        </form>
+    </section>
+
+    <footer>
+        © 2025 Consultorio Daniel
+    </footer>
+</body>
+
+</html>
